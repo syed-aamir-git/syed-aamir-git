@@ -34,6 +34,10 @@
 
 </details>
 
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/syedaamir_?theme=nord&font=Ubuntu&ext=heatmap)
+
+
 #### Open tabs
 
 - `TAB 01` **[ZeroPlateAI](https://github.com/syed-aamir-git/ZeroPlateAI)** · SIH Problem Statement 26234  
