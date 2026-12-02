@@ -42,6 +42,8 @@
 
 - `TAB 01` **[ZeroPlateAI](https://github.com/syed-aamir-git/ZeroPlateAI)** · SIH Problem Statement 26234  
   <sub>TypeScript</sub>
+- `TAB 02` **[CODAK](https://github.com/syed-aamir-git/CODAK)** · Academic Learning Platform
+  <sub>TypeScript</sub>
 
 <p align="center">
 <picture>
