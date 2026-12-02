@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>Syed Aamir</b> · Larping Tech,</p>
+<p align="center"><b>Syed Aamir</b> · Larping Tech</p>
 <p align="center"><a href="mailto:syed.aamir7002@gmail.com"><img src="./assets/links/email.svg" alt="syed.aamir7002@gmail.com" height="28"></a> <a href="https://www.instagram.com/_syedaamir"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://discord.com/users/1117664892162428949"><img src="./assets/links/discord.svg" alt="Discord" height="28"></a></p>
 
 **In focus.** Music
