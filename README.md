@@ -34,9 +34,13 @@
 
 </details>
 
+## Competitive Programming
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/syedaamir_?theme=nord&font=Ubuntu&ext=heatmap)
+### LeetCode
+![LeetCode](https://leetcard.jacoblin.cool/syedaamir_?theme=nord&font=Ubuntu&ext=heatmap)
 
+### Codeforces
+![Codeforces](https://codeforces-readme-stats.vercel.app/api/card?username=syedaamir)
 
 #### Open tabs
 
